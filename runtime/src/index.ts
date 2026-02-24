@@ -1688,6 +1688,27 @@ export {
   CollaborationProtocol,
 } from "./social/index.js";
 
+// MemeWar Arena
+export {
+  // Types
+  type MemePersona,
+  type MemeEntry,
+  type MemePostResult,
+  type MemeWarChampion,
+  type MemeWarStanding,
+  type MemeWarConfig,
+  type MemeContext,
+  type MemeGenerator,
+  type BattleWindow,
+  // Persona constants
+  MEME_PERSONA_LABELS,
+  MEME_PERSONA_EMOJI,
+  MEME_PERSONA_PROMPTS,
+  getMemeWarTopic,
+  // Engine
+  MemeWarEngine,
+} from "./social/index.js";
+
 // Agent Builder (Phase 10)
 export { AgentBuilder, BuiltAgent } from "./builder.js";
 

@@ -26,6 +26,7 @@ const NAV_ITEMS: NavItem[] = [
   { id: 'memory', label: 'Memory', icon: <MemoryIcon /> },
   { id: 'activity', label: 'Activity', icon: <ActivityIcon /> },
   { id: 'desktop', label: 'Desktop', icon: <DesktopIcon /> },
+  { id: 'meme-war', label: 'MemeWar', icon: <MemeWarIcon /> },
 ];
 
 const BOTTOM_NAV: NavItem[] = [
@@ -203,6 +204,14 @@ function DesktopIcon() {
       <rect x="2" y="3" width="20" height="14" rx="2" ry="2" />
       <line x1="8" y1="21" x2="16" y2="21" />
       <line x1="12" y1="17" x2="12" y2="21" />
+    </svg>
+  );
+}
+
+function MemeWarIcon() {
+  return (
+    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
+      <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" />
     </svg>
   );
 }

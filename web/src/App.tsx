@@ -29,6 +29,7 @@ import { ActivityFeedView } from './components/activity/ActivityFeedView';
 import { SettingsView } from './components/settings/SettingsView';
 import { PaymentView } from './components/payment/PaymentView';
 import { DesktopView } from './components/desktop/DesktopView';
+import { MemeWarView } from './components/meme-war/MemeWarView';
 
 // Type helper: extract handleMessage from hook return
 type WithHandler<T> = T & { handleMessage: (msg: WSMessage) => void };
@@ -221,6 +222,15 @@ export default function App() {
             )}
             {currentView === 'payment' && (
               <PaymentView wallet={walletInfo} />
+            )}
+            {currentView === 'meme-war' && (
+              <MemeWarView
+                standings={[]}
+                recentMemes={[]}
+                lastChampion={null}
+                loading={false}
+                onRefresh={() => {}}
+              />
             )}
           </div>
         </main>
